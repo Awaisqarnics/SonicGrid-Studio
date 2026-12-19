@@ -1,0 +1,15 @@
+debug/main.o
+debug/StringVoice.o
+debug/Scale.o
+debug/Sequencer.o
+debug/AudioEngine.o
+debug/Theme.o
+debug/GridWidget.o
+debug/MainWindow.o
+debug/SelfTest.o
+debug/History.o
+debug/Presets.o
+debug/AssignmentQA.o
+debug/moc_AudioEngine.o
+debug/moc_GridWidget.o
+debug/moc_MainWindow.o

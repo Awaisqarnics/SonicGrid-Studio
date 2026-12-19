@@ -1,0 +1,15 @@
+release/main.o
+release/StringVoice.o
+release/Scale.o
+release/Sequencer.o
+release/AudioEngine.o
+release/Theme.o
+release/GridWidget.o
+release/MainWindow.o
+release/SelfTest.o
+release/History.o
+release/Presets.o
+release/AssignmentQA.o
+release/moc_AudioEngine.o
+release/moc_GridWidget.o
+release/moc_MainWindow.o
